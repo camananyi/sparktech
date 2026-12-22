@@ -164,7 +164,7 @@
 </div>
 
 <footer>
-  <p>&copy; 2026 SPARK Initiative. Empowering the next generation of African tech leaders.</p>
+  <p>&copy; 2027 SPARK Initiative. Empowering the next generation of African tech leaders.</p>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>

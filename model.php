@@ -348,7 +348,7 @@ footer {
 
 <!-- Footer -->
 <footer>
-    © 2026 SPARK Initiative. Empowering the next generation of African tech leaders.
+    © 2027 SPARK Initiative. Empowering the next generation of African tech leaders.
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
