@@ -340,7 +340,7 @@ footer {
             Join a community of students learning technology skills and building real projects.
         </p>
 
-        <a href="https://forms.gle/LyGEiSEaQNVL2oWb8" class="btn btn-light btn-lg mt-3">
+        <a href="apply.html" class="btn btn-light btn-lg mt-3">
             Sign Up
         </a>
     </div>
